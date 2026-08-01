@@ -8,6 +8,8 @@ add_executable(AstraCore
 src/main.cpp
 src/version.cpp
 src/logger.cpp
+src/config.cpp
+
 )
 target_include_directories(AstraCore PRIVATE ${PROJECT_SOURCE_DIR}/include)
 target_include_directories(AstraCore PRIVATE ${PROJECT_SOURCE_DIR}/include)
